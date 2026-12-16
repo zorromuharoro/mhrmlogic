@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opel &amp; Vauxhall diagnostic app for C20XE, C20LET, C20NE, C25XE, C14SE – MHRM LOGIC</title>
+<meta name="description" content="Android app that reads and clears fault codes and shows live data on 1987–1997 Opel/Vauxhall petrol cars (Astra F, Vectra A, Calibra, Kadett E, Omega A, Corsa B) with a USB KKL cable. ELM327 does not work on these cars.">
+<link rel="canonical" href="https://zorromuharoro.github.io/mhrmlogic/">
+<link rel="alternate" hreflang="en" href="https://zorromuharoro.github.io/mhrmlogic/">
+<link rel="alternate" hreflang="tr" href="https://zorromuharoro.github.io/mhrmlogic/tr/">
+<link rel="alternate" hreflang="de" href="https://zorromuharoro.github.io/mhrmlogic/de/">
+<link rel="alternate" hreflang="x-default" href="https://zorromuharoro.github.io/mhrmlogic/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Opel &amp; Vauxhall diagnostic app for C20XE, C20LET, C20NE, C25XE, C14SE – MHRM LOGIC">
+<meta property="og:description" content="Android app that reads and clears fault codes and shows live data on 1987–1997 Opel/Vauxhall petrol cars (Astra F, Vectra A, Calibra, Kadett E, Omega A, Corsa B) with a USB KKL cable. ELM327 does not work on these cars.">
+<meta property="og:url" content="https://zorromuharoro.github.io/mhrmlogic/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "MHRM LOGIC Diagnostic", "operatingSystem": "Android", "applicationCategory": "AutomotiveApplication", "description": "Android app that reads and clears fault codes and shows live data on 1987–1997 Opel/Vauxhall petrol cars (Astra F, Vectra A, Calibra, Kadett E, Omega A, Corsa B) with a USB KKL cable. ELM327 does not work on these cars.", "url": "https://zorromuharoro.github.io/mhrmlogic/", "installUrl": "https://play.google.com/store/apps/details?id=com.mhrm.logic.diagnostic", "downloadUrl": "https://play.google.com/store/apps/details?id=com.mhrm.logic.diagnostic", "inLanguage": ["en", "tr", "de", "fr", "es", "it", "nl", "pl", "pt"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "description": "Free cable test and basic data; one-time in-app purchase unlocks full features"}, "publisher": {"@type": "Organization", "name": "MHRM LOGIC"}, "keywords": "Opel, Vauxhall, Astra F, Vectra A, Calibra, Kadett E, Omega A, Corsa B, Motronic 1.5, Motronic M2.5, Motronic M2.7, Motronic M2.8, Multec, KKL, C20XE, C20LET, C20NE, 20NE, 20XE, C25XE, C24NE, C14SE, C16SE"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does ELM327 work on an Opel Astra F, Vectra A or Calibra?", "acceptedAnswer": {"@type": "Answer", "text": "No. 1987–1997 Opel and Vauxhall petrol cars use the older KW71, KW81 and KW5280 protocols, not OBD2. ELM327, Bluetooth OBD2 and Wi-Fi OBD adapters cannot read them. A USB KKL cable with the MHRM LOGIC app can."}}, {"@type": "Question", "name": "How do I read fault codes on a C20XE engine?", "acceptedAnswer": {"@type": "Answer", "text": "Connect a USB KKL cable to the Opel diagnostic socket and to your Android phone with an OTG adapter, open MHRM LOGIC, pick your car (for example Astra F GSi 16V, Vectra A 16V or Calibra 16V) and read the fault memory. Both Motronic M2.5 and M2.8 C20XE ECUs are supported."}}, {"@type": "Question", "name": "Can I read the Calibra Turbo C20LET ECU with my phone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. MHRM LOGIC supports the Bosch Motronic M2.7 ECU of the C20LET in the Calibra Turbo 4x4 and Vectra A Turbo 4x4: fault codes, live data and actuator tests."}}, {"@type": "Question", "name": "Which app reads the Opel C25XE V6 Motronic M2.8?", "acceptedAnswer": {"@type": "Answer", "text": "MHRM LOGIC reads fault codes, live data and runs actuator tests on the Motronic M2.8 V6 ECU in the Calibra V6 and Vectra A 2.5 V6 (Vauxhall Cavalier V6)."}}, {"@type": "Question", "name": "Does it work with Multec on the Astra F 1.4 and 1.6 (C14SE, C16SE)?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The GM Multec-M ECU in Astra F and Corsa B C14SE, 14SE and C16SE engines is supported over KW81."}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "The cable test, connection, ECU identification, the number of stored faults and two live gauges are free. All gauges, fault clearing, adaptation reset and actuator tests unlock with a one-time in-app purchase."}}, {"@type": "Question", "name": "Does the app remap or chip-tune the ECU?", "acceptedAnswer": {"@type": "Answer", "text": "No. It does not write maps or reprogram the ECU. Clearing and resets ask for double confirmation; actuator tests only run with the engine stopped."}}]}</script>
+<style>body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d1d1f;background:#faf8f4}
+main{max-width:860px;margin:0 auto;padding:24px 18px 60px}h1{font-size:1.8rem;line-height:1.2}
+h2{margin-top:2.2rem;font-size:1.3rem}table{border-collapse:collapse;width:100%;font-size:.93rem}
+th,td{border-bottom:1px solid #ddd6c8;padding:7px 6px;text-align:left;vertical-align:top}th{background:#efe9dd}
+.btn{display:inline-block;background:#1d1d1f;color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-weight:600}
+nav a{margin-right:12px}dt{font-weight:600;margin-top:1rem}dd{margin:.3rem 0 0}small{color:#555}
+@media(max-width:600px){table{font-size:.82rem}}</style>
+</head>
+<body>
+<main>
+<nav><a href="https://zorromuharoro.github.io/mhrmlogic/" hreflang="en">EN</a> <a href="https://zorromuharoro.github.io/mhrmlogic/tr/" hreflang="tr">TR</a> <a href="https://zorromuharoro.github.io/mhrmlogic/de/" hreflang="de">DE</a></nav>
+<h1>Diagnose a classic Opel or Vauxhall from your Android phone</h1>
+<p>MHRM LOGIC is an Android app that connects to the engine ECU of 1987–1997 petrol Opel and Vauxhall cars through a USB KKL cable (FTDI FT232RL or CH340). It reads and clears fault codes, shows live sensor data, resets adaptations and runs actuator tests. These cars are older than OBD2, so ELM327 and Bluetooth OBD2 scanners cannot talk to them.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.mhrm.logic.diagnostic">Get it on Google Play</a></p>
+<h2>Supported cars and engine codes</h2>
+<table><thead><tr><th>Opel model</th><th>Also sold as</th><th>Years</th><th>Engine code</th><th>ECU</th></tr></thead><tbody>
+<tr><td>Astra F</td><td>Vauxhall Astra Mk3</td><td>1991-1998</td><td>C14SE, 14SE, C16SE</td><td>GM Multec-M</td></tr>
+<tr><td>Astra F GSi 16V</td><td>Vauxhall Astra Mk3 GSi 16V</td><td>1991-1996</td><td>C20XE</td><td>Bosch Motronic M2.5 / M2.8</td></tr>
+<tr><td>Corsa B</td><td>Vauxhall Corsa B</td><td>1993+</td><td>C14SE</td><td>GM Multec-M</td></tr>
+<tr><td>Vectra A</td><td>Vauxhall Cavalier Mk3</td><td>1990-1995</td><td>20NE, C20NE</td><td>Bosch Motronic 1.5</td></tr>
+<tr><td>Vectra A 2000 16V / GT</td><td>Vauxhall Cavalier Mk3 GSi / SRi 16V</td><td>1989-1995</td><td>20XEJ, C20XE</td><td>Bosch Motronic M2.5 / M2.8</td></tr>
+<tr><td>Vectra A Turbo 4x4</td><td>Vauxhall Cavalier Mk3 Turbo 4x4</td><td>1992-1995</td><td>C20LET</td><td>Bosch Motronic M2.7</td></tr>
+<tr><td>Vectra A 2.5 V6</td><td>Vauxhall Cavalier Mk3 2.5 V6</td><td>1993-1995</td><td>C25XE</td><td>Bosch Motronic M2.8</td></tr>
+<tr><td>Calibra 2.0 8V</td><td>Vauxhall Calibra 8V</td><td>1990-1997</td><td>C20NE</td><td>Bosch Motronic 1.5</td></tr>
+<tr><td>Calibra 16V / 4x4</td><td>Vauxhall Calibra 16V, Holden Calibra</td><td>1990-1995</td><td>C20XE</td><td>Bosch Motronic M2.5 / M2.8</td></tr>
+<tr><td>Calibra Turbo 4x4</td><td>Vauxhall Calibra Turbo, Holden Calibra Turbo</td><td>1992-1997</td><td>C20LET</td><td>Bosch Motronic M2.7</td></tr>
+<tr><td>Calibra V6</td><td>Vauxhall Calibra V6, Holden Calibra V6</td><td>1993-1997</td><td>C25XE</td><td>Bosch Motronic M2.8</td></tr>
+<tr><td>Kadett E GSi 16V</td><td>Vauxhall Astra Mk2 GTE 16V</td><td>1988-1991</td><td>20XE, C20XE</td><td>Bosch Motronic M2.5</td></tr>
+<tr><td>Omega A</td><td>Vauxhall Carlton</td><td>1986-1993</td><td>20NE, C20NE, C24NE</td><td>Bosch Motronic 1.5</td></tr>
+</tbody></table>
+<h2>What the app does</h2>
+<ul><li>Read and clear engine fault codes (DTC) with plain-language descriptions</li>
+<li>Live data: RPM, coolant and intake air temperature, throttle position, lambda sensor, injector time, ignition advance, battery voltage, MAP / air flow</li>
+<li>Reset learned adaptation values; idle and TPS setup help</li>
+<li>Actuator tests on supported ECUs (idle valve, canister valve, injector, check engine light)</li>
+<li>ECU identification (Bosch part number, software version)</li>
+<li>Free cable test before going to the car</li></ul>
+<h2>What you need</h2>
+<ul><li>Android phone or tablet with USB-OTG</li>
+<li>USB KKL diagnostic cable with FTDI FT232RL or CH340 chip (the cable sold as “VAG KKL 409.1” works)</li>
+<li>OTG adapter and, for the Opel 10-pin diagnostic socket, an adapter lead</li></ul>
+<h2>Questions and answers</h2>
+<dl><dt>Does ELM327 work on an Opel Astra F, Vectra A or Calibra?</dt><dd>No. 1987–1997 Opel and Vauxhall petrol cars use the older KW71, KW81 and KW5280 protocols, not OBD2. ELM327, Bluetooth OBD2 and Wi-Fi OBD adapters cannot read them. A USB KKL cable with the MHRM LOGIC app can.</dd>
+<dt>How do I read fault codes on a C20XE engine?</dt><dd>Connect a USB KKL cable to the Opel diagnostic socket and to your Android phone with an OTG adapter, open MHRM LOGIC, pick your car (for example Astra F GSi 16V, Vectra A 16V or Calibra 16V) and read the fault memory. Both Motronic M2.5 and M2.8 C20XE ECUs are supported.</dd>
+<dt>Can I read the Calibra Turbo C20LET ECU with my phone?</dt><dd>Yes. MHRM LOGIC supports the Bosch Motronic M2.7 ECU of the C20LET in the Calibra Turbo 4x4 and Vectra A Turbo 4x4: fault codes, live data and actuator tests.</dd>
+<dt>Which app reads the Opel C25XE V6 Motronic M2.8?</dt><dd>MHRM LOGIC reads fault codes, live data and runs actuator tests on the Motronic M2.8 V6 ECU in the Calibra V6 and Vectra A 2.5 V6 (Vauxhall Cavalier V6).</dd>
+<dt>Does it work with Multec on the Astra F 1.4 and 1.6 (C14SE, C16SE)?</dt><dd>Yes. The GM Multec-M ECU in Astra F and Corsa B C14SE, 14SE and C16SE engines is supported over KW81.</dd>
+<dt>Is it free?</dt><dd>The cable test, connection, ECU identification, the number of stored faults and two live gauges are free. All gauges, fault clearing, adaptation reset and actuator tests unlock with a one-time in-app purchase.</dd>
+<dt>Does the app remap or chip-tune the ECU?</dt><dd>No. It does not write maps or reprogram the ECU. Clearing and resets ask for double confirmation; actuator tests only run with the engine stopped.</dd></dl>
+<p>Languages: English, Türkçe, Deutsch, Français, Español, Italiano, Nederlands, Polski, Português</p>
+<p><small>MHRM LOGIC is an independent developer and is not affiliated with Opel, Vauxhall, Holden, Stellantis, General Motors or Bosch. Brand and engine names only describe compatibility.</small></p>
+</main>
+</body>
+</html>
