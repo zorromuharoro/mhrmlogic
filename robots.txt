@@ -13,4 +13,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://zorromuharoro.github.io/mhrmlogic/sitemap.xml
+Sitemap: https://mhrmlogic.me/mhrmlogic/sitemap.xml

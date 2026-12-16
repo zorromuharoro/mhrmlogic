@@ -3,7 +3,7 @@
 > Android diagnostic app for 1987–1997 petrol Opel and Vauxhall cars. Connects to the engine ECU with a USB KKL cable (FTDI FT232RL or CH340) and reads/clears fault codes, shows live data, resets adaptations and runs actuator tests. ELM327 and Bluetooth OBD2 scanners do not work on these pre-OBD2 cars.
 
 - Google Play: https://play.google.com/store/apps/details?id=com.mhrm.logic.diagnostic
-- Website: https://zorromuharoro.github.io/mhrmlogic/ (Turkish: https://zorromuharoro.github.io/mhrmlogic/tr/, German: https://zorromuharoro.github.io/mhrmlogic/de/)
+- Website: https://mhrmlogic.me/mhrmlogic/ (Turkish: https://mhrmlogic.me/mhrmlogic/tr/, German: https://mhrmlogic.me/mhrmlogic/de/)
 - Protocols: KW71 (Bosch Motronic 1.5, M2.5, M2.7), KW81 (GM Multec-M), KW5280 (Bosch Motronic M2.8)
 - Price: free cable test, connection, ECU ID, fault count and two live gauges; one-time in-app purchase unlocks the rest
 - Does not remap or reprogram the ECU
